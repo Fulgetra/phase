@@ -5,7 +5,7 @@
   "icon": "G",
   "format": "modern",
   "version": 1,
-  "updated": "2026-12-22T00:00:00Z",
+  "updated": "2026-12-23T00:00:00Z",
   "source": "https://www.mtggoldfish.com/metagame/modern",
   "decks": [
     {
@@ -188,23 +188,15 @@
       "main": [
         {
           "count": 4,
-          "name": "Mishra's Bauble"
-        },
-        {
-          "count": 4,
-          "name": "Fiery Islet"
-        },
-        {
-          "count": 2,
-          "name": "Welding Jar"
-        },
-        {
-          "count": 4,
-          "name": "Spirebluff Canal"
+          "name": "Pinnacle Emissary"
         },
         {
           "count": 4,
           "name": "Tormod's Crypt"
+        },
+        {
+          "count": 4,
+          "name": "Fiery Islet"
         },
         {
           "count": 3,
@@ -212,97 +204,113 @@
         },
         {
           "count": 1,
-          "name": "Island"
-        },
-        {
-          "count": 1,
-          "name": "Skateboard"
-        },
-        {
-          "count": 2,
-          "name": "Kappa Cannoneer"
-        },
-        {
-          "count": 1,
-          "name": "Shadowspear"
-        },
-        {
-          "count": 4,
-          "name": "Engineered Explosives"
-        },
-        {
-          "count": 4,
-          "name": "Pinnacle Emissary"
-        },
-        {
-          "count": 1,
-          "name": "Pithing Needle"
-        },
-        {
-          "count": 2,
-          "name": "Emry, Lurker of the Loch"
-        },
-        {
-          "count": 2,
-          "name": "Kappa Cannoneer"
-        },
-        {
-          "count": 4,
-          "name": "Urza's Saga"
-        },
-        {
-          "count": 3,
-          "name": "Mox Opal"
-        },
-        {
-          "count": 1,
-          "name": "Mox Opal"
+          "name": "Steam Vents"
         },
         {
           "count": 2,
           "name": "Metallic Rebuke"
         },
         {
-          "count": 1,
-          "name": "Sink into Stupor"
-        },
-        {
           "count": 4,
-          "name": "Weapons Manufacturing"
-        },
-        {
-          "count": 1,
-          "name": "Steam Vents"
-        },
-        {
-          "count": 1,
-          "name": "Salvage Titan"
+          "name": "Spirebluff Canal"
         },
         {
           "count": 2,
           "name": "Shivan Reef"
         },
         {
+          "count": 4,
+          "name": "Engineered Explosives"
+        },
+        {
+          "count": 1,
+          "name": "Shadowspear"
+        },
+        {
+          "count": 1,
+          "name": "Skateboard"
+        },
+        {
+          "count": 1,
+          "name": "Island"
+        },
+        {
+          "count": 4,
+          "name": "Weapons Manufacturing"
+        },
+        {
+          "count": 2,
+          "name": "Welding Jar"
+        },
+        {
+          "count": 1,
+          "name": "Pithing Needle"
+        },
+        {
+          "count": 1,
+          "name": "Island"
+        },
+        {
+          "count": 4,
+          "name": "Mox Opal"
+        },
+        {
+          "count": 2,
+          "name": "Emry, Lurker of the Loch"
+        },
+        {
+          "count": 4,
+          "name": "Urza's Saga"
+        },
+        {
+          "count": 4,
+          "name": "Kappa Cannoneer"
+        },
+        {
           "count": 2,
           "name": "Preordain"
+        },
+        {
+          "count": 1,
+          "name": "Salvage Titan"
+        },
+        {
+          "count": 4,
+          "name": "Mishra's Bauble"
         }
       ],
       "sideboard": [
+        {
+          "count": 2,
+          "name": "Consign to Memory"
+        },
         {
           "count": 2,
           "name": "Damping Sphere"
         },
         {
           "count": 1,
-          "name": "Grafdigger's Cage"
+          "name": "Whipflare"
+        },
+        {
+          "count": 1,
+          "name": "Swan Song"
         },
         {
           "count": 1,
           "name": "Mystical Dispute"
         },
         {
-          "count": 2,
-          "name": "Consign to Memory"
+          "count": 3,
+          "name": "Galvanic Blast"
+        },
+        {
+          "count": 1,
+          "name": "Disruptor Flute"
+        },
+        {
+          "count": 1,
+          "name": "Shattering Spree"
         },
         {
           "count": 2,
@@ -311,162 +319,6 @@
         {
           "count": 1,
           "name": "Metallic Rebuke"
-        },
-        {
-          "count": 2,
-          "name": "Galvanic Blast"
-        },
-        {
-          "count": 1,
-          "name": "Disruptor Flute"
-        },
-        {
-          "count": 2,
-          "name": "Whipflare"
-        },
-        {
-          "count": 1,
-          "name": "Swan Song"
-        }
-      ]
-    },
-    {
-      "name": "Ruby Storm",
-      "author": "MTGGoldfish",
-      "colors": [
-        "B",
-        "R",
-        "W"
-      ],
-      "tags": [
-        "modern"
-      ],
-      "main": [
-        {
-          "count": 2,
-          "name": "Scalding Tarn"
-        },
-        {
-          "count": 1,
-          "name": "Artist's Talent"
-        },
-        {
-          "count": 1,
-          "name": "Blood Crypt"
-        },
-        {
-          "count": 4,
-          "name": "Ruby Medallion"
-        },
-        {
-          "count": 1,
-          "name": "Elegant Parlor"
-        },
-        {
-          "count": 4,
-          "name": "Ral, Monsoon Mage"
-        },
-        {
-          "count": 4,
-          "name": "Hex Magic"
-        },
-        {
-          "count": 3,
-          "name": "Past in Flames"
-        },
-        {
-          "count": 1,
-          "name": "Raucous Theater"
-        },
-        {
-          "count": 4,
-          "name": "Pyretic Ritual"
-        },
-        {
-          "count": 4,
-          "name": "Manamorphose"
-        },
-        {
-          "count": 4,
-          "name": "Reckless Impulse"
-        },
-        {
-          "count": 4,
-          "name": "Desperate Ritual"
-        },
-        {
-          "count": 3,
-          "name": "Bloodstained Mire"
-        },
-        {
-          "count": 1,
-          "name": "Sacred Foundry"
-        },
-        {
-          "count": 2,
-          "name": "Twinned Vision"
-        },
-        {
-          "count": 2,
-          "name": "Valakut Awakening"
-        },
-        {
-          "count": 2,
-          "name": "Wish"
-        },
-        {
-          "count": 3,
-          "name": "Arid Mesa"
-        },
-        {
-          "count": 4,
-          "name": "Wrenn's Resolve"
-        },
-        {
-          "count": 3,
-          "name": "Wooded Foothills"
-        },
-        {
-          "count": 1,
-          "name": "Mountain"
-        },
-        {
-          "count": 1,
-          "name": "Mountain"
-        },
-        {
-          "count": 1,
-          "name": "Mountain"
-        }
-      ],
-      "sideboard": [
-        {
-          "count": 1,
-          "name": "Past in Flames"
-        },
-        {
-          "count": 1,
-          "name": "Grapeshot"
-        },
-        {
-          "count": 1,
-          "name": "Empty the Warrens"
-        },
-        {
-          "count": 4,
-          "name": "Prismatic Ending"
-        },
-        {
-          "count": 3,
-          "name": "Wear // Tear"
-        },
-        {
-          "count": 4,
-          "name": "Thoughtseize"
-        },
-        {
-          "count": 1,
-          "name": "Brotherhood's End"
         }
       ]
     },
@@ -610,6 +462,146 @@
         {
           "count": 1,
           "name": "Bloodchief's Thirst"
+        }
+      ]
+    },
+    {
+      "name": "Ruby Storm",
+      "author": "MTGGoldfish",
+      "colors": [
+        "B",
+        "R",
+        "W"
+      ],
+      "tags": [
+        "modern"
+      ],
+      "main": [
+        {
+          "count": 2,
+          "name": "Scalding Tarn"
+        },
+        {
+          "count": 1,
+          "name": "Artist's Talent"
+        },
+        {
+          "count": 1,
+          "name": "Blood Crypt"
+        },
+        {
+          "count": 4,
+          "name": "Ruby Medallion"
+        },
+        {
+          "count": 1,
+          "name": "Elegant Parlor"
+        },
+        {
+          "count": 4,
+          "name": "Ral, Monsoon Mage"
+        },
+        {
+          "count": 4,
+          "name": "Hex Magic"
+        },
+        {
+          "count": 3,
+          "name": "Past in Flames"
+        },
+        {
+          "count": 1,
+          "name": "Raucous Theater"
+        },
+        {
+          "count": 4,
+          "name": "Pyretic Ritual"
+        },
+        {
+          "count": 4,
+          "name": "Manamorphose"
+        },
+        {
+          "count": 4,
+          "name": "Reckless Impulse"
+        },
+        {
+          "count": 4,
+          "name": "Desperate Ritual"
+        },
+        {
+          "count": 3,
+          "name": "Bloodstained Mire"
+        },
+        {
+          "count": 1,
+          "name": "Sacred Foundry"
+        },
+        {
+          "count": 2,
+          "name": "Twinned Vision"
+        },
+        {
+          "count": 2,
+          "name": "Valakut Awakening"
+        },
+        {
+          "count": 2,
+          "name": "Wish"
+        },
+        {
+          "count": 3,
+          "name": "Arid Mesa"
+        },
+        {
+          "count": 4,
+          "name": "Wrenn's Resolve"
+        },
+        {
+          "count": 3,
+          "name": "Wooded Foothills"
+        },
+        {
+          "count": 1,
+          "name": "Mountain"
+        },
+        {
+          "count": 1,
+          "name": "Mountain"
+        },
+        {
+          "count": 1,
+          "name": "Mountain"
+        }
+      ],
+      "sideboard": [
+        {
+          "count": 1,
+          "name": "Past in Flames"
+        },
+        {
+          "count": 1,
+          "name": "Grapeshot"
+        },
+        {
+          "count": 1,
+          "name": "Empty the Warrens"
+        },
+        {
+          "count": 4,
+          "name": "Prismatic Ending"
+        },
+        {
+          "count": 3,
+          "name": "Wear // Tear"
+        },
+        {
+          "count": 4,
+          "name": "Thoughtseize"
+        },
+        {
+          "count": 1,
+          "name": "Brotherhood's End"
         }
       ]
     },
@@ -1093,8 +1085,8 @@
       "name": "Izzet Prowess",
       "author": "MTGGoldfish",
       "colors": [
-        "U",
-        "R"
+        "R",
+        "U"
       ],
       "tags": [
         "modern"
@@ -1102,23 +1094,27 @@
       "main": [
         {
           "count": 4,
-          "name": "Cori-Steel Cutter"
+          "name": "Mishra's Bauble"
+        },
+        {
+          "count": 1,
+          "name": "Bloodstained Mire"
         },
         {
           "count": 4,
-          "name": "Mishra's Bauble"
+          "name": "Preordain"
         },
         {
           "count": 4,
           "name": "Expressive Iteration"
         },
         {
-          "count": 1,
+          "count": 2,
           "name": "Fiery Islet"
         },
         {
           "count": 4,
-          "name": "Lava Dart"
+          "name": "Cori-Steel Cutter"
         },
         {
           "count": 4,
@@ -1130,7 +1126,15 @@
         },
         {
           "count": 4,
-          "name": "Lightning Bolt"
+          "name": "Lava Dart"
+        },
+        {
+          "count": 3,
+          "name": "Slickshot Show-Off"
+        },
+        {
+          "count": 3,
+          "name": "Mountain"
         },
         {
           "count": 1,
@@ -1141,54 +1145,46 @@
           "name": "Violent Urge"
         },
         {
-          "count": 3,
-          "name": "Steam Vents"
-        },
-        {
-          "count": 2,
-          "name": "Arid Mesa"
-        },
-        {
-          "count": 3,
-          "name": "Mountain"
-        },
-        {
           "count": 1,
           "name": "Unholy Heat"
-        },
-        {
-          "count": 4,
-          "name": "Preordain"
-        },
-        {
-          "count": 3,
-          "name": "Bloodstained Mire"
         },
         {
           "count": 4,
           "name": "Dragon's Rage Channeler"
         },
         {
-          "count": 2,
+          "count": 3,
           "name": "Scalding Tarn"
         },
         {
+          "count": 3,
+          "name": "Arid Mesa"
+        },
+        {
+          "count": 1,
+          "name": "Pompous Battlemage"
+        },
+        {
           "count": 4,
-          "name": "Slickshot Show-Off"
+          "name": "Lightning Bolt"
         },
         {
           "count": 3,
+          "name": "Steam Vents"
+        },
+        {
+          "count": 2,
           "name": "Wooded Foothills"
         }
       ],
       "sideboard": [
         {
           "count": 2,
-          "name": "Spell Snare"
+          "name": "Tormod's Crypt"
         },
         {
           "count": 1,
-          "name": "End the Festivities"
+          "name": "Into the Flood Maw"
         },
         {
           "count": 1,
@@ -1196,15 +1192,15 @@
         },
         {
           "count": 3,
-          "name": "Consign to Memory"
+          "name": "Unholy Heat"
         },
         {
           "count": 2,
-          "name": "Tormod's Crypt"
+          "name": "Spell Snare"
         },
         {
-          "count": 3,
-          "name": "Unholy Heat"
+          "count": 2,
+          "name": "Consign to Memory"
         },
         {
           "count": 1,
@@ -1212,11 +1208,15 @@
         },
         {
           "count": 1,
-          "name": "Mystical Dispute"
+          "name": "Spell Pierce"
         },
         {
           "count": 1,
-          "name": "Into the Flood Maw"
+          "name": "Violent Urge"
+        },
+        {
+          "count": 1,
+          "name": "Spell Pierce"
         }
       ]
     },
